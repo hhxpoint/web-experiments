@@ -93,3 +93,12 @@ node --check webrtc-signaling/public/*.html 2>/dev/null || true
 ## License
 
 本仓库代码 MIT；第三方库与模型遵循各自许可。
+
+<!-- project-chart:start -->
+
+## Project Composition
+
+<a href="assets/project-composition.svg"><img src="assets/project-composition.svg" alt="File type composition of hhxpoint/web-experiments" width="100%"></a>
+
+<sub>22 files by type · snapshot 2026-12-02</sub>
+<!-- project-chart:end -->
